@@ -1,0 +1,18 @@
+year = 2026
+if year == 2026:
+    print("The current year is 2026.")
+    birth_year = int(input("Enter your birth year: "))
+    age= year-birth_year
+    print("You are", age, "years old.")
+    
+    favorite_color=input("what is your favorite color")
+    print("Your favorite color is :",favorite_color,)
+
+    gender=input("what is your gender")
+    print("Your gender is :",gender,)
+
+    address=input("what is your address")
+    print("Your address is :",address,)
+
+    country=input("what is your country")
+    print("Your country is :",country,)
